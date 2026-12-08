@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: "Natraj Graphics | Designing • Printing • Multimedia — Surat",
   description:
     "You dream it, we design it! Complete Designing, Offset Printing, Multimedia, Textile Sample Folders, Wedding Cards & Corporate Gifting solutions in Surat by Jagdish & Rakesh Limbachiya.",
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
   keywords: [
     "Natraj Graphics",
     "Offset Printing Surat",
