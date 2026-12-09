@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
+  Building2,
   Mail,
   MapPin,
   MessageCircle,
@@ -46,17 +47,22 @@ export default function ContactFooter({ onOpenQuote }: ContactFooterProps) {
                 </div>
               </div>
 
-              {/* Founders */}
+              {/* Founders, Mobile & GSTIN */}
               <div className="mt-7 rounded-2xl border border-slate-200/80 bg-white p-5 shadow-xs">
-                <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#B91C1C]">
-                  <Users className="h-4 w-4" />
-                  <span>Founders &amp; Creative Leads</span>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#B91C1C]">
+                    <Users className="h-4 w-4" />
+                    <span>Founders &amp; Creative Leads</span>
+                  </div>
+                  <span className="rounded-md bg-[#F9FAFB] px-2.5 py-1 text-[11px] font-bold tracking-wide text-[#1E1B4B] ring-1 ring-slate-200/80">
+                    GSTIN: {BRAND_INFO.gstin}
+                  </span>
                 </div>
                 <p className="mt-1.5 text-base font-bold tracking-[-0.01em] text-[#1E1B4B]">
                   {BRAND_INFO.founders.join(" & ")}
                 </p>
 
-                <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {BRAND_INFO.phones.map((p) => (
                     <a
                       key={p.display}
@@ -66,12 +72,23 @@ export default function ContactFooter({ onOpenQuote }: ContactFooterProps) {
                       <span className="block text-[11px] font-medium text-slate-500">
                         {p.label}
                       </span>
-                      <span className="mt-0.5 inline-flex items-center gap-1 text-xs font-bold text-[#1E1B4B] group-hover:text-[#B91C1C]">
-                        <Phone className="h-3 w-3" />
+                      <span className="mt-0.5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1E1B4B] group-hover:text-[#B91C1C]">
+                        <Phone className="h-3.5 w-3.5" />
                         {p.display}
                       </span>
                     </a>
                   ))}
+
+                  <div className="rounded-xl border border-slate-200/80 bg-[#F9FAFB] p-3">
+                    <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500">
+                      <Building2 className="h-3 w-3 text-[#B91C1C]" />
+                      Bank Details ({BRAND_INFO.bankDetails.bankName})
+                    </span>
+                    <span className="mt-0.5 block text-xs font-bold text-[#1E1B4B]">
+                      Ac. {BRAND_INFO.bankDetails.accountNo} • IFSC:{" "}
+                      {BRAND_INFO.bankDetails.ifsc}
+                    </span>
+                  </div>
                 </div>
               </div>
 
@@ -133,11 +150,11 @@ export default function ContactFooter({ onOpenQuote }: ContactFooterProps) {
             </div>
           </div>
 
-          {/* Right: Embedded Google Map for Silver Point Complex, Bhatar Road, Surat */}
+          {/* Right: Embedded Google Map for Silver Point, Bhatar char Rasta, Surat */}
           <div className="lg:col-span-6">
             <div className="relative h-full min-h-[340px] overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-xs">
               <iframe
-                title="Natraj Graphics — Silver Point Complex, Bhatar Road, Surat"
+                title="Natraj Graphics — Silver Point, Bhatar char Rasta, Surat"
                 src={BRAND_INFO.links.mapsEmbed}
                 className="h-full min-h-[340px] w-full border-0"
                 loading="lazy"

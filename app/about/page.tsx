@@ -30,7 +30,7 @@ const PROCESS_STEPS = [
     step: "04",
     title: "Quality Check & Pan-India Dispatch",
     description:
-      "Strict piece-by-piece inspection at our Bhatar Road, Surat studio with secure packaging and timely delivery across India.",
+      "Strict piece-by-piece inspection at our Bhatar char Rasta, Surat studio with secure packaging and timely delivery across India.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function AboutPage() {
         </h1>
 
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-          Founded in 2006 at Silver Point Complex on Bhatar Road, Surat,{" "}
+          Founded in 2006 at Silver Point on Bhatar char Rasta, Surat,{" "}
           <strong className="font-semibold text-[#1E1B4B]">
             Natraj Graphics
           </strong>{" "}

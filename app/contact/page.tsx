@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import {
   ArrowUpRight,
+  Building2,
   Check,
   Copy,
   Mail,
@@ -81,8 +82,8 @@ export default function ContactPage() {
             <strong className="font-semibold text-[#1E1B4B]">
               {BRAND_INFO.founders.join(" & ")}
             </strong>{" "}
-            or visit our Bhatar Road studio in Surat for paper samples, finish
-            proofs, and bulk pricing.
+            or visit our Bhatar char Rasta studio in Surat for paper samples,
+            finish proofs, and bulk pricing.
           </p>
         </div>
 
@@ -247,6 +248,23 @@ export default function ContactPage() {
                 >
                   {BRAND_INFO.email}
                 </a>
+              </div>
+
+              <div className="mt-4 rounded-2xl border border-slate-200/70 bg-[#F9FAFB] p-4">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#B91C1C]">
+                    <Building2 className="h-3.5 w-3.5" />
+                    <span>GSTIN &amp; Bank Details</span>
+                  </span>
+                </div>
+                <p className="mt-2 text-xs font-bold text-[#1E1B4B]">
+                  GSTIN: {BRAND_INFO.gstin}
+                </p>
+                <p className="mt-1 text-xs font-medium text-slate-600">
+                  Ac. {BRAND_INFO.bankDetails.accountNo} •{" "}
+                  {BRAND_INFO.bankDetails.bankName} • IFSC:{" "}
+                  {BRAND_INFO.bankDetails.ifsc}
+                </p>
               </div>
 
               <a

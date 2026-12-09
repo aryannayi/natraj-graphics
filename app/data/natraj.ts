@@ -5,14 +5,18 @@ export const BRAND_INFO = {
   tagline: "Designing - Printing - Multimedia",
   motto: "You dream it, we design it!",
   founders: ["Jagdish Limbachiya", "Rakesh Limbachiya"],
+  gstin: "24AFSPN1745E1ZE",
   address:
-    "L-36, Silver Point Complex, Opp. Vidya Bharti School, Bhatar Road, Surat - 395007 (Guj.) India",
+    "Shop no. G-40-41, Silver Point, Opp. Vidhyabharti School, Bhatar char Rasta, Surat 395007",
   phones: [
-    { label: "Jagdish / Rakesh", display: "+91 92778 55592", href: "tel:+919277855592" },
-    { label: "WhatsApp / Mobile", display: "+91 99792 13462", href: "tel:+919979213462" },
-    { label: "Office", display: "+91 72848 35548", href: "tel:+917284835548" },
+    { label: "Mobile / WhatsApp", display: "+91 92778 55592", href: "tel:+919277855592" },
   ],
   email: "natrajgraphics2006@gmail.com",
+  bankDetails: {
+    accountNo: "37902136230",
+    bankName: "State Bank of India",
+    ifsc: "SBIN0010993",
+  },
   links: {
     whatsapp:
       "https://api.whatsapp.com/message/R6AL4XXDLFFZA1?autoload=1&app_absent=0",
@@ -21,9 +25,9 @@ export const BRAND_INFO = {
     pinterest:
       "https://in.pinterest.com/natrajgraphics2006/?invite_code=27e9bbe2a78b42dc9385947cdac70b31&sender=697354460959115012",
     mapsEmbed:
-      "https://maps.google.com/maps?q=Silver+Point+Complex,+Bhatar+Road,+Surat,+Gujarat+395007&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=Silver+Point,+Bhatar+char+Rasta,+Surat,+Gujarat+395007&t=&z=16&ie=UTF8&iwloc=&output=embed",
     mapsDirect:
-      "https://www.google.com/maps/search/?api=1&query=Silver+Point+Complex,+Opp.+Vidya+Bharti+School,+Bhatar+Road,+Surat+395007",
+      "https://www.google.com/maps/search/?api=1&query=Silver+Point,+Opp.+Vidhyabharti+School,+Bhatar+char+Rasta,+Surat+395007",
   },
 } as const;
 

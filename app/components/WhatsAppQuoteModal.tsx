@@ -217,7 +217,7 @@ export default function WhatsAppQuoteModal({
             <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4 text-xs text-slate-500">
               <span className="inline-flex items-center gap-1.5 font-medium">
                 <Phone className="h-3.5 w-3.5 text-[#B91C1C]" />
-                Direct: +91 92778 55592 / +91 99792 13462
+                Direct: +91 92778 55592
               </span>
               <a
                 href={BRAND_INFO.links.whatsapp}
